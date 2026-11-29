@@ -138,5 +138,10 @@
     "id": 50682659,
     "title": "PocketBase has moved off GitHub",
     "slug": "pocketbase-has-moved-off-github"
+  },
+  {
+    "id": 50686688,
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "slug": "google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-t"
   }
 ]
