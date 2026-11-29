@@ -133,5 +133,10 @@
     "id": 50676672,
     "title": "Farewell",
     "slug": "farewell"
+  },
+  {
+    "id": 50682659,
+    "title": "PocketBase has moved off GitHub",
+    "slug": "pocketbase-has-moved-off-github"
   }
 ]
