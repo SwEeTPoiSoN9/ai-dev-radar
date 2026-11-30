@@ -148,5 +148,10 @@
     "id": 50693649,
     "title": "Claude and I found a dwarf planet candidate",
     "slug": "claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+    "id": 50699217,
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+    "slug": "i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code-9"
   }
 ]
