@@ -173,5 +173,10 @@
     "id": 50756729,
     "title": "Keeping HTTPS Connections Safe in Chrome",
     "slug": "keeping-https-connections-safe-in-chrome"
+  },
+  {
+    "id": 50762585,
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "slug": "did-ai-rediscover-a-cryptographic-attack-nsa-had-known-since-2015"
   }
 ]
