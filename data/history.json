@@ -363,5 +363,10 @@
     "id": 51033885,
     "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
     "slug": "neutrino-2-frontier-26b-reasoning-in-4-8-gb"
+  },
+  {
+    "id": 51039008,
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "slug": "an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus"
   }
 ]
