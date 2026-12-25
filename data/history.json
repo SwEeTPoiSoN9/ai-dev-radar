@@ -378,5 +378,10 @@
     "id": 51046440,
     "title": "Opus had silently removed full protein sequences from our mutation SFT data",
     "slug": "opus-had-silently-removed-full-protein-sequences-from-our-mutatio"
+  },
+  {
+    "id": 51050196,
+    "title": "Found a backdoor on my NixOS laptop",
+    "slug": "found-a-backdoor-on-my-nixos-laptop"
   }
 ]
