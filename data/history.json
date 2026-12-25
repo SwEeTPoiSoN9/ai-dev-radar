@@ -383,5 +383,10 @@
     "id": 51050196,
     "title": "Found a backdoor on my NixOS laptop",
     "slug": "found-a-backdoor-on-my-nixos-laptop"
+  },
+  {
+    "id": 51052051,
+    "title": "Freenet 1.0",
+    "slug": "freenet-1-0"
   }
 ]
