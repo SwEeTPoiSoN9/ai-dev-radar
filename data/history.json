@@ -408,5 +408,10 @@
     "id": 51071146,
     "title": "Dav1d 1.6.0 Concorde",
     "slug": "dav1d-1-6-0-concorde"
+  },
+  {
+    "id": 51072633,
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "slug": "new-collision-attacks-on-sha-512-37-and-38-step-practical-collisi"
   }
 ]
