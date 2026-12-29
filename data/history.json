@@ -423,5 +423,10 @@
     "id": 51081074,
     "title": "Writing Leads to Thinking",
     "slug": "writing-leads-to-thinking"
+  },
+  {
+    "id": 51090336,
+    "title": "Claymation with Three.js",
+    "slug": "claymation-with-three-js"
   }
 ]
