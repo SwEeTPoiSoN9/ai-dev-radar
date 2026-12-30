@@ -438,5 +438,10 @@
     "id": 51104011,
     "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
     "slug": "google-says-attacker-copied-gemini-4-hydrogen-and-carbon-code"
+  },
+  {
+    "id": 51109070,
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "slug": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-password"
   }
 ]
