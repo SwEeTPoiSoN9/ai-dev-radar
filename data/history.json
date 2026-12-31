@@ -458,5 +458,10 @@
     "id": 51125724,
     "title": "NIST \u2013 Cryptographic Algorithm Transitions",
     "slug": "nist-cryptographic-algorithm-transitions"
+  },
+  {
+    "id": 51130170,
+    "title": "Claude Sift Beacon Evidence",
+    "slug": "claude-sift-beacon-evidence"
   }
 ]
