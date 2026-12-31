@@ -463,5 +463,10 @@
     "id": 51130170,
     "title": "Claude Sift Beacon Evidence",
     "slug": "claude-sift-beacon-evidence"
+  },
+  {
+    "id": 51133672,
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "slug": "chatgpt-desktop-uploads-local-code-with-training-and-analytics-of"
   }
 ]
